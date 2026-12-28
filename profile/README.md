@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Letterwinner/.github/main/profile/assets/letterwinner-banner.svg" alt="Letterwinner. Every kid gets a highlight." width="100%">
 </p>
 
-Letterwinner makes sports photos, custom graphics and mixtapes for youth and school athletes in the Baton Rouge area. We're getting ready for our first games, and this is where we build the software behind them.
+Letterwinner makes sports photos, custom graphics and mixtapes for youth and school athletes. We're getting ready for our first games, and this is where we build the software behind them.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Letterwinner/.github/main/profile/assets/tile-photos.svg" alt="Photos. Shot at the game." width="32%">
@@ -60,4 +60,4 @@ Email [contact@letterwinner.co](mailto:contact@letterwinner.co), or find us on [
   </picture>
 </h2>
 
-Found a security hole, or a photo that shouldn't be up? Email [contact@letterwinner.co](mailto:contact@letterwinner.co). Please don't open a public issue, and don't include a child's photo or full name in your first message.
+Found a security hole, or a photo that shouldn't be up? Email [contact@letterwinner.co](mailto:contact@letterwinner.co).
